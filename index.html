@@ -477,6 +477,13 @@ h3{font-size:clamp(16px,1.4vw,19px);line-height:1.25;letter-spacing:0}
 .m-evt .crowd{opacity:.9}
 .m-reels .feed div::after{display:none}
 
+/* capa do case no celular */
+.phone__ph{justify-content:flex-end;padding-bottom:48px;overflow:hidden}
+.phone__cover{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease)}
+.phone__ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 45%,rgba(0,0,0,.65))}
+.phone__ph>*:not(.phone__cover){position:relative;z-index:1}
+.phone__ph:hover .phone__cover{transform:scale(1.05)}
+
 /* modal: abre a partir do card */
 .modal__box{height:min(720px,78svh);background:#111113}
 .modal__box iframe{height:100%}
@@ -780,6 +787,7 @@ h3{font-size:clamp(16px,1.4vw,19px);line-height:1.25;letter-spacing:0}
       <div class="phone" id="phone">
         <div class="phone__screen" id="phoneScreen">
           <div class="phone__ph" id="phonePh">
+            <img class="phone__cover" src="img/thumbs/Dbd98xBx9M7.jpg" alt="Case oftalmologista" loading="lazy">
             <div class="card__play"><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z" fill="#fff"/></svg></div>
             <span>Assistir ao case</span>
           </div>
